@@ -5,15 +5,13 @@
   "setup_warned": "2026-12",
   "breach": {},
   "watched": [],
-  "fund_breach": {
-    "VFEA|15": "2026-12-16"
-  },
+  "fund_breach": {},
   "fund_fired": {
     "VUAA": [],
     "XDEW": [],
     "EXUS": [],
     "VFEA": []
   },
-  "last_digest": "2026-12-13",
+  "last_digest": "2026-12-16",
   "last_plan_alert": "2026-12"
 }
