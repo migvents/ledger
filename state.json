@@ -1,7 +1,7 @@
 {
   "fired": [],
   "last_rebalance_alert": "",
-  "last_tob_alert": "2026-11",
+  "last_tob_alert": "2026-12",
   "setup_warned": "2026-12",
   "breach": {},
   "watched": [],
@@ -12,6 +12,6 @@
     "EXUS": [],
     "VFEA": []
   },
-  "last_digest": "2026-12-19",
+  "last_digest": "2026-12-20",
   "last_plan_alert": "2026-12"
 }
